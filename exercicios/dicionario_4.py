@@ -18,6 +18,7 @@ lista_pessoas = list()
 
 for p in range(0, 2):
     pessoa["nome"] = input("Nome: ")
-    pessoa["data_aniv"] = input("Data de aniversário: ")
+    pessoa["ano"] = input("Data de aniversário: ")
+
 
 
